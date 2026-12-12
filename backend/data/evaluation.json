@@ -1,0 +1,263 @@
+{
+ "generated_from": [
+  "data/processed/phase1b/comparison.json",
+  "data/processed/phase2/energy_gate.json"
+ ],
+ "holdout_note": "42 photos frozen before inference (manifest checksum 806dc20a...): 20 in-scope PlantDoc photos (5 per pilot label) and 22 negatives (potato, soybean, rice, unrelated). Web-sourced images, not SADC field photos.",
+ "models": [
+  {
+   "key": "baseline",
+   "name": "MobileNetV2 (reference)",
+   "pilot": 20,
+   "top1": 8,
+   "top1_with_crop": 11,
+   "accepted": 2,
+   "accepted_correct": 1,
+   "negatives": 22,
+   "negatives_passed": 2,
+   "size_mb": 9.23,
+   "p50_ms": 3.79,
+   "p95_ms": 4.18,
+   "peak_mib": 205,
+   "ece_raw": 0.432,
+   "ece_scaled": 0.199
+  },
+  {
+   "key": "mobile",
+   "name": "MobileNetV3-Small (ConCaPlant)",
+   "pilot": 20,
+   "top1": 6,
+   "top1_with_crop": 6,
+   "accepted": 0,
+   "accepted_correct": 0,
+   "negatives": 22,
+   "negatives_passed": 0,
+   "size_mb": 6.45,
+   "p50_ms": 1.49,
+   "p95_ms": 1.68,
+   "peak_mib": 194,
+   "ece_raw": 0.102,
+   "ece_scaled": 0.13
+  },
+  {
+   "key": "efficient",
+   "name": "EfficientNetV2-S",
+   "pilot": 20,
+   "top1": 7,
+   "top1_with_crop": 11,
+   "accepted": 0,
+   "accepted_correct": 0,
+   "negatives": 22,
+   "negatives_passed": 0,
+   "size_mb": 82.0,
+   "p50_ms": 29.71,
+   "p95_ms": 31.64,
+   "peak_mib": 283,
+   "ece_raw": 0.385,
+   "ece_scaled": 0.128
+  },
+  {
+   "key": "resnet",
+   "name": "ResNet50 INT8",
+   "pilot": 20,
+   "top1": 11,
+   "top1_with_crop": 11,
+   "accepted": 5,
+   "accepted_correct": 5,
+   "negatives": 22,
+   "negatives_passed": 2,
+   "size_mb": 23.83,
+   "p50_ms": 11.92,
+   "p95_ms": 12.87,
+   "peak_mib": 219,
+   "ece_raw": 0.236,
+   "ece_scaled": 0.13
+  },
+  {
+   "key": "tiny",
+   "name": "TinyViT-11M INT8 (KrishiLoop)",
+   "pilot": 20,
+   "top1": 14,
+   "top1_with_crop": 15,
+   "accepted": 14,
+   "accepted_correct": 14,
+   "negatives": 22,
+   "negatives_passed": 1,
+   "size_mb": 11.5,
+   "p50_ms": 42.89,
+   "p95_ms": 157.87,
+   "peak_mib": 231,
+   "ece_raw": 0.224,
+   "ece_scaled": 0.142
+  }
+ ],
+ "tinyvit_holdout_per_class": [
+  {
+   "label": "Maize gray leaf spot",
+   "correct": 4,
+   "total": 5
+  },
+  {
+   "label": "Tomato early blight",
+   "correct": 4,
+   "total": 5
+  },
+  {
+   "label": "Tomato late blight",
+   "correct": 3,
+   "total": 5
+  },
+  {
+   "label": "Healthy tomato",
+   "correct": 3,
+   "total": 5
+  }
+ ],
+ "temperature": 0.9330329915368074,
+ "energy_experiment": {
+  "threshold": -5.740273475646973,
+  "explore": {
+   "screened": {
+    "pilot": 29,
+    "accepted": 16,
+    "correct": 15,
+    "negatives": 23,
+    "negatives_passed": 1,
+    "negatives_passed_by_group": {
+     "outside_pilot": 1
+    },
+    "stress_passed": {}
+   },
+   "screened_energy": {
+    "pilot": 29,
+    "accepted": 16,
+    "correct": 15,
+    "negatives": 23,
+    "negatives_passed": 1,
+    "negatives_passed_by_group": {
+     "outside_pilot": 1
+    },
+    "stress_passed": {}
+   },
+   "energy_by_group": {
+    "full_frame": {
+     "n": 1,
+     "median": -7.831363166117154,
+     "min": -7.831363166117154,
+     "max": -7.831363166117154,
+     "below_threshold": 1
+    },
+    "full_frame_outside": {
+     "n": 3,
+     "median": -7.309969752330957,
+     "min": -7.707816135169864,
+     "max": -7.056259564522622,
+     "below_threshold": 3
+    },
+    "lab_control": {
+     "n": 6,
+     "median": -6.891532104050162,
+     "min": -7.3441192993777955,
+     "max": -6.3366355402131385,
+     "below_threshold": 6
+    },
+    "outside_pilot": {
+     "n": 8,
+     "median": -6.903334968272214,
+     "min": -7.467750925275226,
+     "max": -6.135639429295599,
+     "below_threshold": 8
+    },
+    "pilot_diseased": {
+     "n": 20,
+     "median": -6.454736427374721,
+     "min": -7.380849124403066,
+     "max": -5.484033262844272,
+     "below_threshold": 18
+    },
+    "pilot_healthy": {
+     "n": 8,
+     "median": -7.189654775773605,
+     "min": -8.053114270059684,
+     "max": -6.391921333043679,
+     "below_threshold": 8
+    },
+    "unrelated": {
+     "n": 6,
+     "median": -6.007058839075477,
+     "min": -6.956938423846058,
+     "max": -5.460903205075919,
+     "below_threshold": 5
+    },
+    "unseen_crop": {
+     "n": 6,
+     "median": -6.40118969128399,
+     "min": -7.067255831453634,
+     "max": -6.196780840465124,
+     "below_threshold": 6
+    }
+   }
+  },
+  "holdout": {
+   "screened": {
+    "pilot": 20,
+    "accepted": 14,
+    "correct": 14,
+    "negatives": 22,
+    "negatives_passed": 1,
+    "negatives_passed_by_group": {
+     "outside_pilot": 1
+    },
+    "stress_passed": {}
+   },
+   "screened_energy": {
+    "pilot": 20,
+    "accepted": 13,
+    "correct": 13,
+    "negatives": 22,
+    "negatives_passed": 1,
+    "negatives_passed_by_group": {
+     "outside_pilot": 1
+    },
+    "stress_passed": {}
+   },
+   "energy_by_group": {
+    "outside_pilot": {
+     "n": 10,
+     "median": -7.040994305671489,
+     "min": -7.585274227253434,
+     "max": -5.933303833136244,
+     "below_threshold": 10
+    },
+    "pilot_diseased": {
+     "n": 15,
+     "median": -6.912276150852448,
+     "min": -7.819749308965831,
+     "max": -6.132129001982956,
+     "below_threshold": 15
+    },
+    "pilot_healthy": {
+     "n": 5,
+     "median": -6.824396230311502,
+     "min": -7.55243213631842,
+     "max": -5.5654963351303985,
+     "below_threshold": 4
+    },
+    "unrelated": {
+     "n": 6,
+     "median": -5.731512117787588,
+     "min": -6.5437782331937235,
+     "max": -4.9896537719137655,
+     "below_threshold": 3
+    },
+    "unseen_crop": {
+     "n": 6,
+     "median": -6.362569366169247,
+     "min": -7.276570405573879,
+     "max": -5.375405179885129,
+     "below_threshold": 5
+    }
+   }
+  }
+ }
+}

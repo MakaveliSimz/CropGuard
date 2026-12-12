@@ -1,0 +1,277 @@
+country,locality,latitude,longitude,month,years,rain_mm,temperature_c,humidity_pct
+Angola,Huambo,-12.78,15.74,1,30,182.49,19.24,78.33
+Angola,Huambo,-12.78,15.74,2,30,173.26,19.34,78.46
+Angola,Huambo,-12.78,15.74,3,30,261.41,19.53,80.09
+Angola,Huambo,-12.78,15.74,4,30,66.27,19.25,74.94
+Angola,Huambo,-12.78,15.74,5,30,8.09,17.86,59.2
+Angola,Huambo,-12.78,15.74,6,30,0.41,15.95,48.38
+Angola,Huambo,-12.78,15.74,7,30,0.32,16.06,42.82
+Angola,Huambo,-12.78,15.74,8,30,3.36,19.03,38.71
+Angola,Huambo,-12.78,15.74,9,30,19.96,21.81,43.94
+Angola,Huambo,-12.78,15.74,10,30,95.35,22.15,60.18
+Angola,Huambo,-12.78,15.74,11,30,228.44,20.19,75.19
+Angola,Huambo,-12.78,15.74,12,30,192.67,19.5,78.85
+Botswana,Pandamatenga,-18.53,25.63,1,30,147.44,24.68,67.56
+Botswana,Pandamatenga,-18.53,25.63,2,30,121.74,24.08,69.7
+Botswana,Pandamatenga,-18.53,25.63,3,30,79.02,23.98,64.61
+Botswana,Pandamatenga,-18.53,25.63,4,30,23.25,22.52,53.88
+Botswana,Pandamatenga,-18.53,25.63,5,30,3.7,20.04,41.71
+Botswana,Pandamatenga,-18.53,25.63,6,30,5.3,17.25,41.26
+Botswana,Pandamatenga,-18.53,25.63,7,30,0.27,16.63,39.34
+Botswana,Pandamatenga,-18.53,25.63,8,30,0.11,19.83,31.85
+Botswana,Pandamatenga,-18.53,25.63,9,30,2.81,24.09,27.37
+Botswana,Pandamatenga,-18.53,25.63,10,30,11.59,27.38,30.63
+Botswana,Pandamatenga,-18.53,25.63,11,30,67.26,27.09,45.99
+Botswana,Pandamatenga,-18.53,25.63,12,30,120.81,25.42,61.99
+Comoros,Fomboni,-12.28,43.74,1,30,210.18,28.04,79.35
+Comoros,Fomboni,-12.28,43.74,2,30,163.09,28.04,79.85
+Comoros,Fomboni,-12.28,43.74,3,30,151.98,28.16,79.25
+Comoros,Fomboni,-12.28,43.74,4,30,98.59,28.1,77.69
+Comoros,Fomboni,-12.28,43.74,5,30,43.58,27.29,75.98
+Comoros,Fomboni,-12.28,43.74,6,30,28.68,26.17,73.83
+Comoros,Fomboni,-12.28,43.74,7,30,28.07,25.21,74.07
+Comoros,Fomboni,-12.28,43.74,8,30,17.05,24.79,74.7
+Comoros,Fomboni,-12.28,43.74,9,30,13.7,25.14,75.39
+Comoros,Fomboni,-12.28,43.74,10,30,24.04,26.0,76.46
+Comoros,Fomboni,-12.28,43.74,11,30,37.93,27.02,77.0
+Comoros,Fomboni,-12.28,43.74,12,30,90.87,27.86,77.23
+Democratic Republic of Congo,Lubumbashi,-11.67,27.48,1,30,251.06,21.05,84.25
+Democratic Republic of Congo,Lubumbashi,-11.67,27.48,2,30,207.75,21.15,83.75
+Democratic Republic of Congo,Lubumbashi,-11.67,27.48,3,30,186.5,21.16,84.17
+Democratic Republic of Congo,Lubumbashi,-11.67,27.48,4,30,53.47,20.15,80.63
+Democratic Republic of Congo,Lubumbashi,-11.67,27.48,5,30,4.97,18.49,71.98
+Democratic Republic of Congo,Lubumbashi,-11.67,27.48,6,30,0.52,16.6,64.83
+Democratic Republic of Congo,Lubumbashi,-11.67,27.48,7,30,0.42,16.59,58.41
+Democratic Republic of Congo,Lubumbashi,-11.67,27.48,8,30,0.96,19.55,47.83
+Democratic Republic of Congo,Lubumbashi,-11.67,27.48,9,30,2.74,23.3,38.24
+Democratic Republic of Congo,Lubumbashi,-11.67,27.48,10,30,27.33,25.55,43.66
+Democratic Republic of Congo,Lubumbashi,-11.67,27.48,11,30,128.6,23.83,65.6
+Democratic Republic of Congo,Lubumbashi,-11.67,27.48,12,30,261.88,21.63,81.17
+Eswatini,Malkerns,-26.57,31.18,1,30,133.57,22.8,72.68
+Eswatini,Malkerns,-26.57,31.18,2,30,104.03,22.75,73.18
+Eswatini,Malkerns,-26.57,31.18,3,30,94.23,21.72,72.49
+Eswatini,Malkerns,-26.57,31.18,4,30,49.62,19.28,69.56
+Eswatini,Malkerns,-26.57,31.18,5,30,20.2,16.86,61.44
+Eswatini,Malkerns,-26.57,31.18,6,30,10.53,14.47,56.5
+Eswatini,Malkerns,-26.57,31.18,7,30,9.98,14.26,54.8
+Eswatini,Malkerns,-26.57,31.18,8,30,14.13,16.57,53.16
+Eswatini,Malkerns,-26.57,31.18,9,30,27.82,19.57,53.73
+Eswatini,Malkerns,-26.57,31.18,10,30,72.24,20.59,62.35
+Eswatini,Malkerns,-26.57,31.18,11,30,111.24,21.7,66.98
+Eswatini,Malkerns,-26.57,31.18,12,30,130.94,22.7,70.36
+Lesotho,Mafeteng,-29.82,27.24,1,30,106.24,20.14,57.76
+Lesotho,Mafeteng,-29.82,27.24,2,30,91.7,19.4,60.42
+Lesotho,Mafeteng,-29.82,27.24,3,30,78.31,17.29,61.08
+Lesotho,Mafeteng,-29.82,27.24,4,30,49.1,13.32,60.13
+Lesotho,Mafeteng,-29.82,27.24,5,30,23.92,9.55,58.03
+Lesotho,Mafeteng,-29.82,27.24,6,30,15.96,6.06,57.59
+Lesotho,Mafeteng,-29.82,27.24,7,30,11.66,5.96,54.7
+Lesotho,Mafeteng,-29.82,27.24,8,30,22.28,8.48,49.17
+Lesotho,Mafeteng,-29.82,27.24,9,30,22.5,12.9,42.76
+Lesotho,Mafeteng,-29.82,27.24,10,30,72.07,15.69,48.63
+Lesotho,Mafeteng,-29.82,27.24,11,30,83.01,17.32,51.69
+Lesotho,Mafeteng,-29.82,27.24,12,30,100.21,19.26,54.28
+Madagascar,Antsirabe,-19.87,47.03,1,30,454.2,18.96,84.37
+Madagascar,Antsirabe,-19.87,47.03,2,30,353.79,18.71,86.36
+Madagascar,Antsirabe,-19.87,47.03,3,30,249.7,18.33,86.12
+Madagascar,Antsirabe,-19.87,47.03,4,30,105.88,17.01,84.97
+Madagascar,Antsirabe,-19.87,47.03,5,30,40.74,14.91,84.18
+Madagascar,Antsirabe,-19.87,47.03,6,30,31.9,12.65,83.16
+Madagascar,Antsirabe,-19.87,47.03,7,30,38.61,11.9,81.95
+Madagascar,Antsirabe,-19.87,47.03,8,30,21.01,13.12,77.31
+Madagascar,Antsirabe,-19.87,47.03,9,30,23.9,15.37,72.91
+Madagascar,Antsirabe,-19.87,47.03,10,30,75.46,17.9,71.13
+Madagascar,Antsirabe,-19.87,47.03,11,30,183.2,19.13,73.72
+Madagascar,Antsirabe,-19.87,47.03,12,30,319.84,19.3,79.57
+Malawi,Lilongwe,-13.96,33.78,1,30,298.63,21.4,83.53
+Malawi,Lilongwe,-13.96,33.78,2,30,213.48,21.17,84.54
+Malawi,Lilongwe,-13.96,33.78,3,30,162.33,20.73,85.11
+Malawi,Lilongwe,-13.96,33.78,4,30,41.39,19.37,81.08
+Malawi,Lilongwe,-13.96,33.78,5,30,6.5,17.65,74.25
+Malawi,Lilongwe,-13.96,33.78,6,30,2.46,15.93,70.46
+Malawi,Lilongwe,-13.96,33.78,7,30,2.98,15.7,66.7
+Malawi,Lilongwe,-13.96,33.78,8,30,2.52,18.01,59.27
+Malawi,Lilongwe,-13.96,33.78,9,30,2.87,21.26,50.77
+Malawi,Lilongwe,-13.96,33.78,10,30,12.8,23.88,49.58
+Malawi,Lilongwe,-13.96,33.78,11,30,68.6,24.48,57.1
+Malawi,Lilongwe,-13.96,33.78,12,30,231.92,22.52,75.67
+Mauritius,Centre de Flacq,-20.19,57.71,1,30,126.47,26.99,78.77
+Mauritius,Centre de Flacq,-20.19,57.71,2,30,115.58,27.33,78.93
+Mauritius,Centre de Flacq,-20.19,57.71,3,30,120.81,27.07,78.62
+Mauritius,Centre de Flacq,-20.19,57.71,4,30,74.74,26.4,77.65
+Mauritius,Centre de Flacq,-20.19,57.71,5,30,41.11,25.13,74.98
+Mauritius,Centre de Flacq,-20.19,57.71,6,30,31.64,23.67,73.0
+Mauritius,Centre de Flacq,-20.19,57.71,7,30,26.82,22.77,72.65
+Mauritius,Centre de Flacq,-20.19,57.71,8,30,28.04,22.47,72.49
+Mauritius,Centre de Flacq,-20.19,57.71,9,30,25.15,22.76,72.45
+Mauritius,Centre de Flacq,-20.19,57.71,10,30,28.5,23.51,74.05
+Mauritius,Centre de Flacq,-20.19,57.71,11,30,28.4,24.7,74.91
+Mauritius,Centre de Flacq,-20.19,57.71,12,30,54.73,26.18,76.18
+Mozambique,Chimoio,-19.12,33.48,1,30,251.51,25.01,79.8
+Mozambique,Chimoio,-19.12,33.48,2,30,204.32,24.51,81.75
+Mozambique,Chimoio,-19.12,33.48,3,30,173.21,23.7,82.49
+Mozambique,Chimoio,-19.12,33.48,4,30,80.5,21.8,79.39
+Mozambique,Chimoio,-19.12,33.48,5,30,26.81,19.91,73.78
+Mozambique,Chimoio,-19.12,33.48,6,30,22.14,18.33,70.83
+Mozambique,Chimoio,-19.12,33.48,7,30,29.33,17.83,69.93
+Mozambique,Chimoio,-19.12,33.48,8,30,11.06,19.86,64.3
+Mozambique,Chimoio,-19.12,33.48,9,30,19.05,23.11,58.93
+Mozambique,Chimoio,-19.12,33.48,10,30,41.05,25.24,59.27
+Mozambique,Chimoio,-19.12,33.48,11,30,107.88,26.21,63.65
+Mozambique,Chimoio,-19.12,33.48,12,30,221.12,25.48,74.7
+Namibia,Grootfontein,-19.57,18.12,1,30,131.05,24.58,58.45
+Namibia,Grootfontein,-19.57,18.12,2,30,94.38,23.92,61.81
+Namibia,Grootfontein,-19.57,18.12,3,30,75.46,23.3,60.16
+Namibia,Grootfontein,-19.57,18.12,4,30,25.04,21.47,50.35
+Namibia,Grootfontein,-19.57,18.12,5,30,2.38,18.33,36.78
+Namibia,Grootfontein,-19.57,18.12,6,30,0.15,15.23,32.05
+Namibia,Grootfontein,-19.57,18.12,7,30,0.01,14.79,30.83
+Namibia,Grootfontein,-19.57,18.12,8,30,0.33,18.29,22.86
+Namibia,Grootfontein,-19.57,18.12,9,30,3.68,22.75,19.72
+Namibia,Grootfontein,-19.57,18.12,10,30,26.53,25.83,26.27
+Namibia,Grootfontein,-19.57,18.12,11,30,58.74,25.88,39.88
+Namibia,Grootfontein,-19.57,18.12,12,30,92.63,25.58,49.77
+Seychelles,Anse Royale,-4.74,55.52,1,30,219.09,27.21,81.55
+Seychelles,Anse Royale,-4.74,55.52,2,30,123.14,27.55,80.05
+Seychelles,Anse Royale,-4.74,55.52,3,30,109.42,28.09,77.89
+Seychelles,Anse Royale,-4.74,55.52,4,30,113.8,28.45,76.95
+Seychelles,Anse Royale,-4.74,55.52,5,30,103.71,28.04,79.84
+Seychelles,Anse Royale,-4.74,55.52,6,30,77.42,26.86,81.32
+Seychelles,Anse Royale,-4.74,55.52,7,30,53.23,25.93,82.11
+Seychelles,Anse Royale,-4.74,55.52,8,30,68.89,25.91,81.7
+Seychelles,Anse Royale,-4.74,55.52,9,30,99.54,26.59,81.0
+Seychelles,Anse Royale,-4.74,55.52,10,30,110.87,27.0,79.9
+Seychelles,Anse Royale,-4.74,55.52,11,30,125.77,27.16,79.33
+Seychelles,Anse Royale,-4.74,55.52,12,30,162.2,27.27,80.53
+South Africa,Bethlehem,-28.23,28.31,1,30,91.13,21.35,61.03
+South Africa,Bethlehem,-28.23,28.31,2,30,71.96,20.84,62.06
+South Africa,Bethlehem,-28.23,28.31,3,30,67.88,18.88,62.87
+South Africa,Bethlehem,-28.23,28.31,4,30,31.47,15.14,61.41
+South Africa,Bethlehem,-28.23,28.31,5,30,12.79,11.38,56.09
+South Africa,Bethlehem,-28.23,28.31,6,30,9.19,7.87,55.83
+South Africa,Bethlehem,-28.23,28.31,7,30,6.49,7.79,52.27
+South Africa,Bethlehem,-28.23,28.31,8,30,12.72,10.73,46.72
+South Africa,Bethlehem,-28.23,28.31,9,30,16.15,15.26,41.75
+South Africa,Bethlehem,-28.23,28.31,10,30,62.02,17.82,50.78
+South Africa,Bethlehem,-28.23,28.31,11,30,79.86,19.19,55.9
+South Africa,Bethlehem,-28.23,28.31,12,30,92.22,20.68,59.24
+Tanzania,Mbeya,-8.91,33.46,1,30,284.42,17.45,85.43
+Tanzania,Mbeya,-8.91,33.46,2,30,248.49,17.54,85.39
+Tanzania,Mbeya,-8.91,33.46,3,30,260.15,17.62,86.18
+Tanzania,Mbeya,-8.91,33.46,4,30,160.19,17.09,86.11
+Tanzania,Mbeya,-8.91,33.46,5,30,34.03,15.52,83.09
+Tanzania,Mbeya,-8.91,33.46,6,30,9.39,13.29,80.28
+Tanzania,Mbeya,-8.91,33.46,7,30,13.52,12.65,77.44
+Tanzania,Mbeya,-8.91,33.46,8,30,6.85,14.15,72.97
+Tanzania,Mbeya,-8.91,33.46,9,30,2.32,16.25,68.28
+Tanzania,Mbeya,-8.91,33.46,10,30,24.14,18.2,67.08
+Tanzania,Mbeya,-8.91,33.46,11,30,99.02,18.67,72.1
+Tanzania,Mbeya,-8.91,33.46,12,30,284.84,18.04,80.85
+Zambia,Choma,-16.81,26.99,1,30,188.2,22.0,77.45
+Zambia,Choma,-16.81,26.99,2,30,158.27,21.55,79.26
+Zambia,Choma,-16.81,26.99,3,30,113.07,21.19,76.65
+Zambia,Choma,-16.81,26.99,4,30,28.58,19.75,67.87
+Zambia,Choma,-16.81,26.99,5,30,4.04,17.84,56.89
+Zambia,Choma,-16.81,26.99,6,30,0.89,15.53,54.53
+Zambia,Choma,-16.81,26.99,7,30,0.43,15.02,51.18
+Zambia,Choma,-16.81,26.99,8,30,0.31,18.16,41.42
+Zambia,Choma,-16.81,26.99,9,30,2.82,22.12,34.23
+Zambia,Choma,-16.81,26.99,10,30,11.8,24.92,37.66
+Zambia,Choma,-16.81,26.99,11,30,89.03,24.41,54.62
+Zambia,Choma,-16.81,26.99,12,30,187.41,22.59,72.45
+Zimbabwe,Marondera,-18.19,31.55,1,30,192.47,21.19,73.57
+Zimbabwe,Marondera,-18.19,31.55,2,30,133.77,20.94,73.75
+Zimbabwe,Marondera,-18.19,31.55,3,30,85.9,20.42,71.93
+Zimbabwe,Marondera,-18.19,31.55,4,30,28.82,18.61,66.09
+Zimbabwe,Marondera,-18.19,31.55,5,30,8.18,16.22,60.38
+Zimbabwe,Marondera,-18.19,31.55,6,30,2.83,13.85,60.61
+Zimbabwe,Marondera,-18.19,31.55,7,30,13.23,13.45,59.06
+Zimbabwe,Marondera,-18.19,31.55,8,30,2.16,16.1,50.67
+Zimbabwe,Marondera,-18.19,31.55,9,30,5.53,19.85,43.43
+Zimbabwe,Marondera,-18.19,31.55,10,30,25.05,22.27,46.11
+Zimbabwe,Marondera,-18.19,31.55,11,30,93.83,22.57,56.13
+Zimbabwe,Marondera,-18.19,31.55,12,30,183.06,21.6,69.75
+Zimbabwe,Harare,-17.83,31.05,1,30,192.47,21.19,73.57
+Zimbabwe,Harare,-17.83,31.05,2,30,133.77,20.94,73.75
+Zimbabwe,Harare,-17.83,31.05,3,30,85.9,20.42,71.93
+Zimbabwe,Harare,-17.83,31.05,4,30,28.82,18.61,66.09
+Zimbabwe,Harare,-17.83,31.05,5,30,8.18,16.22,60.38
+Zimbabwe,Harare,-17.83,31.05,6,30,2.83,13.85,60.61
+Zimbabwe,Harare,-17.83,31.05,7,30,13.23,13.45,59.06
+Zimbabwe,Harare,-17.83,31.05,8,30,2.16,16.1,50.67
+Zimbabwe,Harare,-17.83,31.05,9,30,5.53,19.85,43.43
+Zimbabwe,Harare,-17.83,31.05,10,30,25.05,22.27,46.11
+Zimbabwe,Harare,-17.83,31.05,11,30,93.83,22.57,56.13
+Zimbabwe,Harare,-17.83,31.05,12,30,183.06,21.6,69.75
+Zimbabwe,Bulawayo,-20.15,28.58,1,30,133.8,22.56,66.29
+Zimbabwe,Bulawayo,-20.15,28.58,2,30,115.59,22.1,67.42
+Zimbabwe,Bulawayo,-20.15,28.58,3,30,76.65,21.35,65.42
+Zimbabwe,Bulawayo,-20.15,28.58,4,30,26.33,19.23,60.53
+Zimbabwe,Bulawayo,-20.15,28.58,5,30,7.15,16.73,52.35
+Zimbabwe,Bulawayo,-20.15,28.58,6,30,3.23,14.35,51.76
+Zimbabwe,Bulawayo,-20.15,28.58,7,30,1.91,13.89,49.9
+Zimbabwe,Bulawayo,-20.15,28.58,8,30,0.74,17.0,40.39
+Zimbabwe,Bulawayo,-20.15,28.58,9,30,6.05,21.1,35.51
+Zimbabwe,Bulawayo,-20.15,28.58,10,30,27.31,23.5,40.26
+Zimbabwe,Bulawayo,-20.15,28.58,11,30,90.7,23.54,52.08
+Zimbabwe,Bulawayo,-20.15,28.58,12,30,136.14,22.86,63.38
+Zimbabwe,Mutare,-18.97,32.67,1,30,216.96,22.15,76.51
+Zimbabwe,Mutare,-18.97,32.67,2,30,171.9,21.69,77.99
+Zimbabwe,Mutare,-18.97,32.67,3,30,129.53,20.8,78.56
+Zimbabwe,Mutare,-18.97,32.67,4,30,61.21,18.75,75.23
+Zimbabwe,Mutare,-18.97,32.67,5,30,19.3,16.6,69.27
+Zimbabwe,Mutare,-18.97,32.67,6,30,15.22,14.58,68.24
+Zimbabwe,Mutare,-18.97,32.67,7,30,18.9,14.15,66.76
+Zimbabwe,Mutare,-18.97,32.67,8,30,7.51,16.57,59.16
+Zimbabwe,Mutare,-18.97,32.67,9,30,15.79,20.0,53.08
+Zimbabwe,Mutare,-18.97,32.67,10,30,36.29,22.27,55.18
+Zimbabwe,Mutare,-18.97,32.67,11,30,109.95,23.11,61.38
+Zimbabwe,Mutare,-18.97,32.67,12,30,226.11,22.51,72.45
+Zimbabwe,Masvingo,-20.07,30.83,1,30,130.02,23.71,66.53
+Zimbabwe,Masvingo,-20.07,30.83,2,30,116.29,23.23,67.98
+Zimbabwe,Masvingo,-20.07,30.83,3,30,85.78,22.24,67.89
+Zimbabwe,Masvingo,-20.07,30.83,4,30,40.3,20.06,64.12
+Zimbabwe,Masvingo,-20.07,30.83,5,30,9.6,17.61,57.35
+Zimbabwe,Masvingo,-20.07,30.83,6,30,5.81,15.3,57.38
+Zimbabwe,Masvingo,-20.07,30.83,7,30,8.24,14.73,56.6
+Zimbabwe,Masvingo,-20.07,30.83,8,30,2.16,17.66,46.94
+Zimbabwe,Masvingo,-20.07,30.83,9,30,10.29,21.6,41.24
+Zimbabwe,Masvingo,-20.07,30.83,10,30,31.16,23.91,44.79
+Zimbabwe,Masvingo,-20.07,30.83,11,30,85.03,24.43,53.67
+Zimbabwe,Masvingo,-20.07,30.83,12,30,144.98,23.95,63.73
+Zambia,Lusaka,-15.42,28.28,1,30,202.77,22.44,80.3
+Zambia,Lusaka,-15.42,28.28,2,30,148.45,22.16,81.39
+Zambia,Lusaka,-15.42,28.28,3,30,103.23,22.16,77.08
+Zambia,Lusaka,-15.42,28.28,4,30,24.05,21.38,65.14
+Zambia,Lusaka,-15.42,28.28,5,30,3.81,19.95,52.39
+Zambia,Lusaka,-15.42,28.28,6,30,0.57,17.8,49.2
+Zambia,Lusaka,-15.42,28.28,7,30,0.4,17.21,47.44
+Zambia,Lusaka,-15.42,28.28,8,30,0.36,20.08,39.29
+Zambia,Lusaka,-15.42,28.28,9,30,1.08,23.78,33.12
+Zambia,Lusaka,-15.42,28.28,10,30,12.42,26.47,35.78
+Zambia,Lusaka,-15.42,28.28,11,30,80.01,25.89,51.3
+Zambia,Lusaka,-15.42,28.28,12,30,188.93,23.4,72.92
+Zambia,Chipata,-13.64,32.65,1,30,256.37,22.65,81.8
+Zambia,Chipata,-13.64,32.65,2,30,200.48,22.48,82.48
+Zambia,Chipata,-13.64,32.65,3,30,150.83,22.26,81.74
+Zambia,Chipata,-13.64,32.65,4,30,34.8,21.37,74.75
+Zambia,Chipata,-13.64,32.65,5,30,5.11,19.94,65.92
+Zambia,Chipata,-13.64,32.65,6,30,1.56,18.21,61.5
+Zambia,Chipata,-13.64,32.65,7,30,1.45,18.08,57.14
+Zambia,Chipata,-13.64,32.65,8,30,1.39,20.75,48.61
+Zambia,Chipata,-13.64,32.65,9,30,1.97,24.11,40.8
+Zambia,Chipata,-13.64,32.65,10,30,9.98,26.59,40.87
+Zambia,Chipata,-13.64,32.65,11,30,61.47,26.77,50.36
+Zambia,Chipata,-13.64,32.65,12,30,203.48,24.05,72.46
+Zambia,Kasama,-10.21,31.18,1,30,254.86,20.6,83.1
+Zambia,Kasama,-10.21,31.18,2,30,212.57,20.65,83.24
+Zambia,Kasama,-10.21,31.18,3,30,192.2,20.62,84.09
+Zambia,Kasama,-10.21,31.18,4,30,64.55,19.93,82.15
+Zambia,Kasama,-10.21,31.18,5,30,9.36,18.56,74.87
+Zambia,Kasama,-10.21,31.18,6,30,2.62,16.57,69.3
+Zambia,Kasama,-10.21,31.18,7,30,2.02,16.37,64.0
+Zambia,Kasama,-10.21,31.18,8,30,3.17,18.93,55.09
+Zambia,Kasama,-10.21,31.18,9,30,2.52,22.25,45.24
+Zambia,Kasama,-10.21,31.18,10,30,17.09,24.75,44.04
+Zambia,Kasama,-10.21,31.18,11,30,97.26,24.03,59.1
+Zambia,Kasama,-10.21,31.18,12,30,226.25,21.57,77.43

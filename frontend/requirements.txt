@@ -1,0 +1,5 @@
+# CropGuard Streamlit client. No model or ML runtime: it only calls the API over HTTP.
+streamlit==1.68.0
+requests==2.34.2
+pandas==3.1.2
+altair==6.4.0

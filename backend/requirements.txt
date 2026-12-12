@@ -1,0 +1,11 @@
+# CropGuard API server (FastAPI + CPU ONNX inference). Tested with Python 3.13.7.
+fastapi==0.168.0
+uvicorn==0.56.0
+python-multipart==0.0.34
+numpy==2.5.5
+onnxruntime==1.32.0
+pillow==13.0.0
+certifi==2026.11.20
+# tests
+pytest==9.2.0
+httpx==0.29.0

@@ -1,0 +1,32 @@
+{
+  "reviewed": "2026-12-06",
+  "note": "Entries come only from docs/phase-1b-agricultural-evidence.md. No pesticide product, crop-use authorisation, approved label, supplier stock, or district contact has been verified for any country, so CropGuard withholds named chemical advice everywhere.",
+  "countries": {
+    "Angola": {},
+    "Botswana": {},
+    "Comoros": {},
+    "Democratic Republic of Congo": {},
+    "Eswatini": {},
+    "Lesotho": {},
+    "Madagascar": {},
+    "Malawi": {},
+    "Mauritius": {},
+    "Mozambique": {},
+    "Namibia": {},
+    "Seychelles": {},
+    "South Africa": {
+      "regulator": {"name": "Registrar of Act 36 (Fertilizers, Farm Feeds, Agricultural Remedies and Stock Remedies Act), Department of Agriculture", "links": [{"label": "Government agricultural remedy registration service", "url": "https://www.gov.za/services/fertilizers-farm-feeds-agricultural-remedies/agricultural-remedy"}], "open": "Current product-level registrations and approved crop/use labels not yet checked."}
+    },
+    "Tanzania": {
+      "regulator": {"name": "Tanzania Plant Health and Pesticides Authority (TPHPA)", "links": [{"label": "TPHPA pesticide management portal", "url": "https://psms.tphpa.go.tz/"}], "open": "Product-level status and approved crop/use labels not yet checked."}
+    },
+    "Zambia": {
+      "extension": {"name": "Ministry of Agriculture extension services", "links": [{"label": "Ministry of Agriculture field extension guide", "url": "https://www.agriculture.gov.zm/integratedportal/?wpfb_dl=312"}], "open": "A district or camp contact (for example Choma) has not been verified. Ask at your nearest Ministry of Agriculture camp or district office."},
+      "regulator": {"name": "Zambia Environmental Management Agency (ZEMA)", "links": [{"label": "ZEMA pesticide licensing", "url": "https://www.zema.org.zm/service/pts/"}], "open": "A current public product register and approved crop/use labels have not been checked."}
+    },
+    "Zimbabwe": {
+      "extension": {"name": "AGRITEX (Agricultural Technical and Extension Services), through the Ministry responsible for agriculture", "links": [{"label": "Ministry advisory directorate (ARDAS)", "url": "https://www.agric.gov.zw/?page_id=7862"}, {"label": "Ministry document naming AGRITEX as the extension pathway", "url": "https://www.agric.gov.zw/wordpress/wp-content/uploads/2020/07/ACRES-P-ZW-AAO-024-PMP-ZIMBABWE-BRIDGING-GAP-AGRICULTURE-CONFLICT-RESOLUTION-AND-ENHANCED-SUSTAINABLE-LIVELIHOODS-PROJECT-1.pdf#page=50"}], "open": "A ward or district AGRITEX contact has not been verified. Ask at your nearest AGRITEX office or through your ward extension officer."},
+      "regulator": {"name": "Department of Research and Specialist Services (DR&SS)", "links": [{"label": "DR&SS registration procedures", "url": "https://drss.gov.zw/index.php/108-fertilizer-farm-feeds-and-remedies"}, {"label": "Ministry permit portal", "url": "https://www.agricpermits.gov.zw/"}], "open": "A current public product register and approved crop/use labels have not been checked."}
+    }
+  }
+}

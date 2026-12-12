@@ -1,0 +1,416 @@
+[
+ {
+  "country": "Angola",
+  "locality": "Huambo",
+  "latitude": -12.78,
+  "longitude": 15.74,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=15.74&latitude=-12.78&start=19910101&end=20201231&format=JSON",
+  "sha256": "226c77cffc80da14f5fd698442f5a038673546204cddf528c117d57ee52e8139",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Botswana",
+  "locality": "Pandamatenga",
+  "latitude": -18.53,
+  "longitude": 25.63,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=25.63&latitude=-18.53&start=19910101&end=20201231&format=JSON",
+  "sha256": "0abfaeb24fedaf0347d428a4f9aea6fbbbcfd7cdadd7610941ba67ff595e3a2c",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Comoros",
+  "locality": "Fomboni",
+  "latitude": -12.28,
+  "longitude": 43.74,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=43.74&latitude=-12.28&start=19910101&end=20201231&format=JSON",
+  "sha256": "2e198755671bc8d68a436bb38fcd94ae3b435a23f27953554243d6f124a90490",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Democratic Republic of Congo",
+  "locality": "Lubumbashi",
+  "latitude": -11.67,
+  "longitude": 27.48,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=27.48&latitude=-11.67&start=19910101&end=20201231&format=JSON",
+  "sha256": "ad5e430c86ab9cf8a0cb154fb1ba767901363a16fa18ecd9459e838a8815123d",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Eswatini",
+  "locality": "Malkerns",
+  "latitude": -26.57,
+  "longitude": 31.18,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=31.18&latitude=-26.57&start=19910101&end=20201231&format=JSON",
+  "sha256": "3e86797d54490c51fbb9d1c1eeb33a6e860de611fbc10d4ead1a709db66d413d",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Lesotho",
+  "locality": "Mafeteng",
+  "latitude": -29.82,
+  "longitude": 27.24,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=27.24&latitude=-29.82&start=19910101&end=20201231&format=JSON",
+  "sha256": "479e2fe6f5efa74e5a6bf2db0e4590bfe613a6bb5f5663cb59ab07c67d1c1e03",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Madagascar",
+  "locality": "Antsirabe",
+  "latitude": -19.87,
+  "longitude": 47.03,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=47.03&latitude=-19.87&start=19910101&end=20201231&format=JSON",
+  "sha256": "c8f0fc024f0a6e1b305d89013fe58fa5381dc4441bacc245270d40c5d8a3cf31",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Malawi",
+  "locality": "Lilongwe",
+  "latitude": -13.96,
+  "longitude": 33.78,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=33.78&latitude=-13.96&start=19910101&end=20201231&format=JSON",
+  "sha256": "7b4e70e06fc8ab136d8884e33753272b51461cece17adbc002fe5a6c72515986",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Mauritius",
+  "locality": "Centre de Flacq",
+  "latitude": -20.19,
+  "longitude": 57.71,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=57.71&latitude=-20.19&start=19910101&end=20201231&format=JSON",
+  "sha256": "817108cec2f0b60b6cca86df59e726e31c94d39139e91901f77cae8d24249e83",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Mozambique",
+  "locality": "Chimoio",
+  "latitude": -19.12,
+  "longitude": 33.48,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=33.48&latitude=-19.12&start=19910101&end=20201231&format=JSON",
+  "sha256": "db0a86d6a1a1b54c201c94ed482d322b3e3d3064b385e1bdfa10927167c6ae3f",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Namibia",
+  "locality": "Grootfontein",
+  "latitude": -19.57,
+  "longitude": 18.12,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=18.12&latitude=-19.57&start=19910101&end=20201231&format=JSON",
+  "sha256": "e84415fd79d9b192f61f5e58b762a9f054f5cca880a73ce8e9b2ae747be9327c",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Seychelles",
+  "locality": "Anse Royale",
+  "latitude": -4.74,
+  "longitude": 55.52,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=55.52&latitude=-4.74&start=19910101&end=20201231&format=JSON",
+  "sha256": "4e9cc629baefd810d64d827ee09a6162120c9abb5ae32531eb42b56cf49f44b3",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "South Africa",
+  "locality": "Bethlehem",
+  "latitude": -28.23,
+  "longitude": 28.31,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=28.31&latitude=-28.23&start=19910101&end=20201231&format=JSON",
+  "sha256": "7d8279a5a683b66feeb71def9a6071bdc8f7c83aed7103913588ca3dbcc489bc",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Tanzania",
+  "locality": "Mbeya",
+  "latitude": -8.91,
+  "longitude": 33.46,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=33.46&latitude=-8.91&start=19910101&end=20201231&format=JSON",
+  "sha256": "2d4b6883580e7eeaacdc5aa7ea8ea5c605f2bb53dcdbbf2f6e030243eec0a07b",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Zambia",
+  "locality": "Choma",
+  "latitude": -16.81,
+  "longitude": 26.99,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=26.99&latitude=-16.81&start=19910101&end=20201231&format=JSON",
+  "sha256": "7bbb12d3347dfbf338f2a0d951a58842ae5f31053df35d6cee492801eb7082b8",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Zimbabwe",
+  "locality": "Marondera",
+  "latitude": -18.19,
+  "longitude": 31.55,
+  "phase": "1B",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=31.55&latitude=-18.19&start=19910101&end=20201231&format=JSON",
+  "sha256": "bfdcbaa9b74baedb5e22874c8bec2006d68b02545c584413082adc84e4184ca5",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-06"
+ },
+ {
+  "country": "Zimbabwe",
+  "locality": "Harare",
+  "latitude": -17.83,
+  "longitude": 31.05,
+  "phase": "2",
+  "same_grid_cell_as": "Marondera",
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=31.05&latitude=-17.83&start=19910101&end=20201231&format=JSON",
+  "sha256": "2f1705dddd2bafce9eae101d5974a9c3b061ec551d5b3acca4e5e8eaf2eeba3f",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-11"
+ },
+ {
+  "country": "Zimbabwe",
+  "locality": "Bulawayo",
+  "latitude": -20.15,
+  "longitude": 28.58,
+  "phase": "2",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=28.58&latitude=-20.15&start=19910101&end=20201231&format=JSON",
+  "sha256": "0307fd2370d5a7cf920ee93c8909db5774d09e5b28efb8e47424e4e2d6477711",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-11"
+ },
+ {
+  "country": "Zimbabwe",
+  "locality": "Mutare",
+  "latitude": -18.97,
+  "longitude": 32.67,
+  "phase": "2",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=32.67&latitude=-18.97&start=19910101&end=20201231&format=JSON",
+  "sha256": "2eb2adde09be9b218e144840e75959fa5d4113cffc1041e92dfd871d1ea8796d",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-11"
+ },
+ {
+  "country": "Zimbabwe",
+  "locality": "Masvingo",
+  "latitude": -20.07,
+  "longitude": 30.83,
+  "phase": "2",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=30.83&latitude=-20.07&start=19910101&end=20201231&format=JSON",
+  "sha256": "99c6fb17264403f524b45c748899b4488cffd3e457133b8273210f29f9ab9c82",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-11"
+ },
+ {
+  "country": "Zambia",
+  "locality": "Lusaka",
+  "latitude": -15.42,
+  "longitude": 28.28,
+  "phase": "2",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=28.28&latitude=-15.42&start=19910101&end=20201231&format=JSON",
+  "sha256": "bf5311dcd2015d311f8490885415541a95348f7c9da22e68158a0fbc3b6e68dd",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-11"
+ },
+ {
+  "country": "Zambia",
+  "locality": "Chipata",
+  "latitude": -13.64,
+  "longitude": 32.65,
+  "phase": "2",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=32.65&latitude=-13.64&start=19910101&end=20201231&format=JSON",
+  "sha256": "de054604238d2dfa75ceb7b14f6ca11f3b51bcca9381f42572d3428c1b509e91",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-11"
+ },
+ {
+  "country": "Zambia",
+  "locality": "Kasama",
+  "latitude": -10.21,
+  "longitude": 31.18,
+  "phase": "2",
+  "same_grid_cell_as": null,
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR%2CT2M%2CRH2M&community=AG&longitude=31.18&latitude=-10.21&start=19910101&end=20201231&format=JSON",
+  "sha256": "69c540da24bd3d626f326b7b04e5c8370399ad4a4919747245e3579f99f59c37",
+  "provider": "NASA/POWER Source Native Resolution Daily Data",
+  "api_version": "v2.10.5",
+  "data_sources": [
+   "MERRA2",
+   "POWER"
+  ],
+  "period": "1991-2020",
+  "retrieved": "2026-12-11"
+ }
+]

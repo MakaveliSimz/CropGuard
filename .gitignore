@@ -1,0 +1,35 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+
+# Local research data and model artifacts stay on D: and out of Git.
+data/raw/
+data/processed/
+models/
+cache/
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
+
+# Local verification and research
+/data/
+/CropGuard-design-reference.jpg
+/frontend/static/approved-maize-portrait.webp
+/frontend/static/approved-mark.webp
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+*.pem
+*.key
+*.safetensors
+*.bin
+*.ckpt
+*.tflite
+.streamlit/secrets.toml

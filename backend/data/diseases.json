@@ -1,0 +1,106 @@
+{
+  "reviewed": "2026-12-11",
+  "note": "Plain-language summaries of the cited extension sources. A local agricultural reviewer has not yet approved this wording for any SADC country.",
+  "sources": {
+    "umn_gls": {"title": "Gray leaf spot on corn (University of Minnesota Extension, reviewed 2018)", "url": "https://extension.umn.edu/agriculture/crop-production/corn/gray-leaf-spot-on-corn", "accessed": "2026-12-11"},
+    "cpn_gls": {"title": "Gray Leaf Spot of Corn (Crop Protection Network, published 2018)", "url": "https://cropprotectionnetwork.org/encyclopedia/gray-leaf-spot-of-corn", "accessed": "2026-12-11"},
+    "umn_eb": {"title": "Early blight in tomato and potato (University of Minnesota Extension, reviewed 2024)", "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato", "accessed": "2026-12-11"},
+    "umn_lb": {"title": "Late blight of tomato and potato (University of Minnesota Extension, reviewed 2021)", "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight", "accessed": "2026-12-11"}
+  },
+  "crops": {
+    "maize": {"name": "Maize", "image_classes": ["maize_gray_leaf_spot", "maize_healthy"], "climate_diseases": ["maize_gray_leaf_spot"]},
+    "tomato": {"name": "Tomato", "image_classes": ["tomato_early_blight", "tomato_late_blight", "tomato_healthy"], "climate_diseases": ["tomato_early_blight", "tomato_late_blight"]}
+  },
+  "conditions": {
+    "maize_gray_leaf_spot": {
+      "crop": "maize",
+      "name": "Gray leaf spot",
+      "model_label": "corn gray leaf spot",
+      "healthy": false,
+      "what_it_looks_like": "Small spots that grow into long, narrow, light tan or grey patches with straight, parallel edges between the leaf veins. Lower leaves usually show it first.",
+      "lookalikes": "Other maize leaf spots and blights can look similar. An extension officer can confirm.",
+      "weather": "Warm weather with long humid or wet periods (many hours of very high humidity) helps the disease spread.",
+      "prevention": [
+        "Plant a maize variety (hybrid) that is resistant to gray leaf spot. Ask your extension officer which ones do well locally.",
+        "Rotate: avoid planting maize after maize in the same field.",
+        "The disease survives on old maize residue. Ask your extension officer whether tillage or residue management suits your field."
+      ],
+      "monitoring": "From about knee height, check the lower leaves every week for long, rectangular grey or tan patches, especially after humid spells.",
+      "sources": ["umn_gls", "cpn_gls"],
+      "climate_rule": {
+        "temperature_c": [20, 32],
+        "temperature_basis": "Sources describe 'moderate to warm temperatures' (UMN) and 'warm (80s°F)' weather (CPN). CropGuard's 20–32 °C monthly-mean band is its own interpretation of those descriptions.",
+        "moisture_basis": "UMN: humidity above 95% for more than 24 hours, or wet weather. CPN: humidity above 90% for 12 or more hours."
+      }
+    },
+    "maize_healthy": {
+      "crop": "maize", "name": "No clear disease signs", "model_label": "corn healthy", "healthy": true,
+      "what_it_looks_like": "The model did not find the patterns it knows for gray leaf spot in this photo.",
+      "lookalikes": "This photo-based result covers only the diseases CropGuard has tested. It does not rule out pests, nutrient problems or other diseases.",
+      "prevention": ["Keep checking the lower leaves every week, especially after humid weather."],
+      "sources": []
+    },
+    "tomato_early_blight": {
+      "crop": "tomato",
+      "name": "Early blight",
+      "model_label": "tomato early blight",
+      "healthy": false,
+      "what_it_looks_like": "Round brown spots on older, lower leaves, often with rings inside like a target, sometimes with yellowing around them. Fruit can get dark, leathery spots.",
+      "lookalikes": "Other tomato leaf spots, such as Septoria leaf spot, can look similar. An extension officer can confirm.",
+      "weather": "Moderate to warm weather with wet leaves, heavy dew or very humid air helps it spread. Rain splashing soil onto the leaves can start infections.",
+      "prevention": [
+        "Water at the base of the plant (drip, soaker hose or careful hand watering) instead of wetting the leaves.",
+        "Avoid working among plants while they are wet from rain, irrigation or dew.",
+        "Stake or trellis and prune plants so air moves and leaves dry faster.",
+        "Use mulch (plastic or organic) between the soil and the leaves.",
+        "Rotate: keep tomatoes and related crops out of the same ground for at least two years.",
+        "Use clean seed, or keep seed only from healthy plants."
+      ],
+      "monitoring": "Check older, lower leaves every week for round brown spots with rings, especially after rain or heavy dew.",
+      "sources": ["umn_eb"],
+      "climate_rule": {
+        "temperature_c": [15, 30],
+        "temperature_basis": "UMN: disease develops at 59–80 °F (15–27 °C) with an optimum of 82–86 °F (28–30 °C). CropGuard uses 15–30 °C as the monthly-mean band.",
+        "moisture_basis": "UMN: spreads with wet weather, heavy dew, or relative humidity of 90% or more; spores need free water or humidity of 90% or more."
+      }
+    },
+    "tomato_late_blight": {
+      "crop": "tomato",
+      "name": "Late blight",
+      "model_label": "tomato late blight",
+      "healthy": false,
+      "what_it_looks_like": "Large dark brown patches on leaves, often with a grey-green edge, not limited by the leaf veins. In humid weather a thin white growth may appear. Fruit can get firm dark brown spots.",
+      "lookalikes": "Other blights and leaf spots can look similar. Late blight can spread very quickly, so ask an extension officer to check promptly.",
+      "weather": "Cool, damp weather favours late blight. Long hot, dry spells slow it down.",
+      "prevention": [
+        "Keep leaves as dry as possible. Water in the morning so leaves dry quickly, using drip or a soaker hose.",
+        "Plant tomatoes where no tomatoes, potatoes, peppers or eggplants have grown for the past 3–4 years.",
+        "Use healthy transplants, control volunteer potato plants and remove or bury crop remains at the end of the season.",
+        "If you suspect late blight, contact your extension officer quickly. It can spread through a field within days."
+      ],
+      "monitoring": "In cool, damp weeks check plants every few days, early in the morning, for large dark patches with pale edges.",
+      "sources": ["umn_lb"],
+      "climate_rule": {
+        "temperature_c": [15, 21],
+        "temperature_basis": "UMN: favours cool (60–70 °F, about 15–21 °C), damp conditions. Prolonged hot, dry days can halt spread.",
+        "moisture_basis": "UMN: cool, wet conditions allow rapid infection and spore production."
+      }
+    },
+    "tomato_healthy": {
+      "crop": "tomato", "name": "No clear disease signs", "model_label": "tomato healthy", "healthy": true,
+      "what_it_looks_like": "The model did not find the patterns it knows for early blight or late blight in this photo.",
+      "lookalikes": "This photo-based result covers only the diseases CropGuard has tested. It does not rule out pests, nutrient problems or other diseases.",
+      "prevention": ["Keep checking older, lower leaves every week, especially after rain or heavy dew."],
+      "sources": []
+    }
+  },
+  "climate_screen": {
+    "title": "Seasonal climate watch levels",
+    "description": "Compares each month's 1991–2020 average temperature, humidity and rainfall at the nearest CropGuard climate point with weather conditions that extension sources describe as favouring each disease.",
+    "temperature_scoring": "In the disease's monthly-mean band = 2; within 3 °C of it = 1; otherwise 0.",
+    "moisture_scoring": "Average relative humidity at least 80% = 2, at least 70% = 1. For rain-fed crops, monthly rain at least 100 mm = 2, at least 50 mm = 1. The higher score counts. For irrigated crops, rain is ignored because watering changes leaf wetness.",
+    "levels": "Higher watch = temperature 2 and moisture 2. Moderate watch = both at least 1. Lower watch = otherwise.",
+    "assumption": "The humidity and rainfall cut-offs are CropGuard screening assumptions. Monthly averages cannot show how many hours leaves stay wet or how many hours humidity stays above 90%, which is what the sources describe.",
+    "not_a_forecast": "Watch levels describe typical past conditions. They are not a forecast, an outbreak report or a probability of disease, and they have not been validated against disease records."
+  }
+}
